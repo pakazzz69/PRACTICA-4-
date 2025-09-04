@@ -1,0 +1,11 @@
+-El problema consistia en hacer una funcion manejando el metodo de la criba para hacer que el tiempo de ejecucion sea mas optimo basandonos en hilos
+usando pruebas como 10 elevando a la 6 hacer que funcione en menos de 2 segundos utilizando ese metodo
+
+- El segundo problema fue en hallar una palabra en un conjutos de letras como los parrafos usando metodo de busqueda binaria haciendo recortes en base a bistes de dos estados 
+
+- La primer solucion como como entendi para resolverlo a lo que entendi fue primero formar una lista de numeros y se hiba eliminado usando multiplos de cada primo hasta que solo queden los numeros primos 
+se identifica los numeros primos  desapareciendo los multiplos de cada numero primo encontrado y el proceso termina cuando cuando el cuadrado del numero primo que esta considerado es mayor que el ultimo numero de la lista 
+
+- la segunda solucion a como lo entendi del metodo binario fue primero ordenar la lista de palabras y luego se divide en dos partes la lista y se compara con la palabra que se busca si es mayor o menor y se descarta la parte que no contiene la palabra y se repite el proceso hasta encontrar la palabra o que no este en la lista
+- El tercer problema fue en hacer que el tiempo de ejecucion sea mas optimo basandonos en hilos usando pruebas como 10 elevando a la 6 hacer que funcione en menos de 2 segundos utilizando ese metodo
+- El cuarto problema fue en hallar una palabra en un conjutos de letras como los parrafos usando metodo de busqueda binaria haciendo recortes en base a bistes de dos estados
